@@ -1,0 +1,10 @@
+{
+  "name": "agent-flow",
+  "version": "0.1.0",
+  "description": "Live flow of the agent in a side panel: model requests, tool calls, subagents, what enters the context, and how full it is",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Ali Altunar"
+  },
+  "license": "MIT"
+}
